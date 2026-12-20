@@ -1,0 +1,45 @@
+{
+  "_readme": "Copy this file to config.json and fill in your details. Only keep the settings you want to change - every other setting uses the defaults in safeguard/config.py.",
+  "telegram": {
+    "token": "YOUR_TELEGRAM_BOT_TOKEN",
+    "chat_ids": [
+      "YOUR_TELEGRAM_CHAT_ID"
+    ]
+  },
+  "arduino": {
+    "port": "auto"
+  },
+  "camera": {
+    "source": 0,
+    "mirror": true,
+    "always_on": false
+  },
+  "model": {
+    "backend": "yolo",
+    "yolo_path": "yolov8n-pose.pt",
+    "imgsz": 416
+  },
+  "alert": {
+    "timeout": 10,
+    "reminder_interval": 60,
+    "require_confirmation": true
+  },
+  "voice": {
+    "enabled": true,
+    "repeat": 7
+  },
+  "privacy": {
+    "blur_faces": false
+  },
+  "dashboard": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8080,
+    "password": ""
+  },
+  "face_id": {
+    "enabled": true,
+    "project_dir": "../face_recognition_system",
+    "backend": "opencv"
+  }
+}

@@ -1,0 +1,22 @@
+config.json
+incidents/
+*.log
+*.log.*
+__pycache__/
+
+# local environment / virtual env
+.venv/
+venv/
+
+# runtime databases (contain personal/local data, not source)
+*.db
+
+# pretrained model weights - auto-downloaded by ultralytics on first run
+*.pt
+
+# bridged face-recognition project (separate repo; contains personal face data)
+face_recognition_system/
+
+# compiled test artifacts
+tests/arduino_sim/sim
+tests/arduino_sim/*.exe
